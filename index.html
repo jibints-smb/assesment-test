@@ -34,6 +34,20 @@
       .animate-scroll {
         animation: scroll-right-left 10s linear infinite;
       }
+      h2.animatedText span {
+        display: block;
+        background: linear-gradient(to right, #fff 50%, #5c5757 50%);
+        color: transparent;
+        background-size: 200% 100%;
+        background-position-x: 100%;
+        background-clip: text;
+        -webkit-background-clip: text;
+      }
+      @media (max-width: 1024px) {
+        h2.animatedText span {
+          display: inline;
+        }
+      }
     </style>
   </head>
 
@@ -46,12 +60,16 @@
           class="mx-auto flex w-full max-w-[1150px] flex-col items-center justify-center"
         >
           <h1
+            id="animated-heading"
             class="overflow-hidden text-center text-[clamp(32px,3.75vw,60px)] leading-[1.2] font-bold"
+            style="font-family: 'Inter', sans-serif"
           >
             Redefining Your Business Success With Apps &amp; Software That Scale
           </h1>
           <p
+            id="animated-paragraph"
             class="mt-4 w-full max-w-[840px] text-center text-[clamp(14px,2vw,24px)] leading-[1.33] font-medium"
+            style="font-family: 'Inter', sans-serif"
           >
             Award-Winning Digital Transformation Company with Strategic
             Innovation Turning Brands into Industry Leaders
@@ -62,6 +80,7 @@
           >
             <span
               class="bg-primary text-16 lg:text-18 flex h-full w-full items-center justify-center gap-2 overflow-hidden rounded-full px-9.5 py-2 leading-[1.38]"
+              style="font-family: 'Inter', sans-serif"
             >
               Get a Free Project Estimate
               <svg
@@ -93,36 +112,36 @@
         </div>
       </div>
       <div
-        class="absolute bottom-0 left-1/2 -translate-x-1/2 pointer-events-none"
+        class="absolute bottom-0 left-1/2 -translate-x-1/2 pointer-events-none hidden sm:block"
       >
-        <!-- Circle 1: Inner circle with custom soft white-blue glow -->
+        <!-- Circle 1: Inner circle with vivid blue + soft white glow at bottom -->
         <span
-          class="absolute rounded-t-full w-[300px] h-[150px] bottom-0 left-1/2 -translate-x-1/2 bg-[#5871F0] shadow-[0px_-5px_70px_13px_#D7EEFF40] before:absolute before:content-[''] before:w-full before:h-full before:bottom-0 before:left-0 before:bg-[radial-gradient(ellipse_at_bottom,_rgba(255,255,255,0.9)_0%,_transparent_95%)] before:rounded-t-full"
+          class="absolute rounded-t-full w-[300px] h-[150px] bottom-0 left-1/2 -translate-x-1/2 bg-[#2A4DFF] shadow-[0px_-5px_90px_20px_#4F6BFF80] before:absolute before:content-[''] before:w-full before:h-full before:bottom-0 before:left-0 before:bg-[radial-gradient(ellipse_at_bottom,_rgba(255,255,255,0.85)_0%,_rgba(0,45,255,0.3)_40%,_transparent_90%)] before:rounded-t-full"
         ></span>
 
-        <!-- Circle 2 -->
+        <!-- Circle 2: Slightly larger blue with faint white blend at bottom -->
         <span
-          class="absolute rounded-t-full w-[500px] h-[250px] bottom-0 left-1/2 -translate-x-1/2 opacity-100 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(88,113,240,0.65)_0%,_rgba(9,13,33,0)_100%)]"
+          class="absolute rounded-t-full w-[500px] h-[250px] bottom-0 left-1/2 -translate-x-1/2 opacity-100 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(0,45,255,0.85)_0%,_rgba(7,9,22,0)_100%)] before:absolute before:content-[''] before:w-full before:h-full before:bottom-0 before:left-0 before:bg-[radial-gradient(ellipse_at_bottom,_rgba(255,255,255,0.5)_0%,_transparent_85%)] before:rounded-t-full"
         ></span>
 
         <!-- Circle 3 -->
         <span
-          class="absolute rounded-t-full w-[700px] h-[350px] bottom-0 left-1/2 -translate-x-1/2 opacity-95 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(88,113,240,0.55)_0%,_rgba(9,13,33,0)_100%)]"
+          class="absolute rounded-t-full w-[700px] h-[350px] bottom-0 left-1/2 -translate-x-1/2 opacity-95 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(0,45,255,0.7)_0%,_rgba(7,9,22,0)_100%)]"
         ></span>
 
         <!-- Circle 4 -->
         <span
-          class="absolute rounded-t-full w-[900px] h-[450px] bottom-0 left-1/2 -translate-x-1/2 opacity-90 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(88,113,240,0.45)_0%,_rgba(9,13,33,0)_100%)]"
+          class="absolute rounded-t-full w-[900px] h-[450px] bottom-0 left-1/2 -translate-x-1/2 opacity-90 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(0,45,255,0.6)_0%,_rgba(7,9,22,0)_100%)]"
         ></span>
 
-        <!-- Circle 5: Outer (faintest) -->
+        <!-- Circle 5 -->
         <span
-          class="absolute rounded-t-full w-[1100px] h-[550px] bottom-0 left-1/2 -translate-x-1/2 opacity-85 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(88,113,240,0.35)_0%,_rgba(9,13,33,0)_100%)]"
+          class="absolute rounded-t-full w-[1100px] h-[550px] bottom-0 left-1/2 -translate-x-1/2 opacity-85 bg-[radial-gradient(50%_50%_at_50%_50%,_rgba(0,45,255,0.5)_0%,_rgba(7,9,22,0)_100%)]"
         ></span>
       </div>
 
       <div
-        class="border-gradient absolute bottom-0 left-0 w-full bg-black/20 py-4 backdrop-blur-lg"
+        class="border-gradient absolute bottom-0 left-0 w-full py-4 backdrop-blur-lg"
       >
         <div class="container mx-auto w-full max-w-[1456px] px-4">
           <div
@@ -130,6 +149,7 @@
           >
             <p
               class="text-14 lg:text-16 2xl:text-18 w-full leading-[1.38] xl:max-w-[500px]"
+              style="font-family: 'Inter', sans-serif"
             >
               Recognized for building the best solutions for startups,
               businesses, and enterprises
@@ -202,269 +222,287 @@
       </div>
     </section>
     <section
-      class="py-15 md:py-30 lg:py-40 xl:py-52.5 bg-[#0D0D0D] relative overflow-hidden"
+      class="overflow-hidden py-[50px] md:py-30 lg:py-40 xl:py-52.5 bg-[#0D0D0D]"
     >
       <div class="container mx-auto w-full max-w-[1456px] px-4">
-        <p
-          class="reveal-text text-[#999999] text-[clamp(28px,2.5vw,40px)] leading-[1.4] max-w-[940px] mx-auto text-justify"
+        <h2
+          class="animatedText mx-auto max-w-[940px] text-[clamp(28px,2.5vw,40px)] leading-[1.4] text-white text-center"
+          style="font-family: 'Inter', sans-serif"
         >
-          As a Clutch 5-rated #1 software development company in the U.S., our
-          team believes in crafting boundless solutions to build, design, and
-          scale AI, mobile, and web-based solutions that drive business growth.
-        </p>
+          <span>As a Clutch 5-rated & #1 software development</span
+          ><span> company in the U.S., NewAgeSysIT believes in</span>
+          <span>crafting boundless solutions to build, design, and</span>
+          <span>scale AI, mobile, and web-based solutions that</span>
+          <span>drive business growth.</span>
+        </h2>
       </div>
     </section>
 
-    <section class="pt-0 pb-15 xl:py-20 bg-[#0D0D0D]">
+    <section class="pt-[50px] pb-[50px] xl:py-20 bg-[#0D0D0D]">
       <div class="container mx-auto w-full max-w-[1456px] px-4">
         <h2
-          class="mb-5 md:mb-10 xl:mb-20 text-center text-[#FFFFFF] font-semibold text-[2rem] leading-[2.5rem] tracking-[0%] align-middle overflow-hidden"
+          class="mb-5 overflow-hidden text-center text-[clamp(32px,3vw,50px)] leading-[1.2] font-semibold md:mb-10 xl:mb-20 text-white"
+          aria-label="Recognized For Excellence"
           style="font-family: 'Inter', sans-serif"
         >
           Recognized For Excellence
         </h2>
-
         <div class="hidden grid-cols-3 gap-8 xl:grid">
           <div class="flex flex-col justify-center gap-8">
-            <div class="min-h-[220px]">
+            <div class="min-h-[220px] animation-element">
               <div
-                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
+                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
               >
                 <div
-                  class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
+                  class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
                 >
-                  <!-- Gradient border -->
-
-                  <!-- Inner dark background -->
-                  <div
-                    class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
+                  <img
+                    alt="UpCity"
+                    loading="lazy"
+                    width="200"
+                    height="65"
+                    decoding="async"
+                    data-nimg="1"
+                    class="object-contain mb-4"
+                    style="color: transparent"
+                    src="images/1.svg"
+                  />
+                  <p
+                    class="text-white/60 xl:max-w-[256px]"
+                    style="
+                      font-family: 'Manrope', sans-serif;
+                      font-weight: 500;
+                      font-style: normal;
+                      font-size: 17px;
+                      line-height: 29px;
+                      letter-spacing: 0px;
+                      text-align: center;
+                      vertical-align: middle;
+                    "
                   >
-                    <img
-                      alt="UpCity"
-                      loading="lazy"
-                      width="200"
-                      height="65"
-                      decoding="async"
-                      data-nimg="1"
-                      class="object-contain mb-4"
-                      style="color: transparent"
-                      src="images/1.svg"
-                    />
-                    <p
-                      class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                      style="font-family: 'Manrope', sans-serif"
-                    >
-                      Top-rated mobile app solution providers in New Jersey
-                    </p>
-                  </div>
+                    Top-rated mobile app solution providers in New Jersey
+                  </p>
                 </div>
               </div>
             </div>
-            <div class="min-h-[220px]">
+            <div class="min-h-[220px] animation-element">
               <div
-                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
+                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
               >
                 <div
-                  class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
+                  class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
                 >
-                  <!-- Gradient border -->
-
-                  <!-- Inner dark background -->
-                  <div
-                    class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
+                  <img
+                    alt="Entrepreneur"
+                    loading="lazy"
+                    width="224"
+                    height="42"
+                    decoding="async"
+                    data-nimg="1"
+                    class="object-contain mb-4"
+                    style="color: transparent"
+                    src="images/2.svg"
+                  />
+                  <p
+                    class="text-white/60 xl:max-w-[256px]"
+                    style="
+                      font-family: 'Manrope', sans-serif;
+                      font-weight: 500;
+                      font-style: normal;
+                      font-size: 17px;
+                      line-height: 29px;
+                      letter-spacing: 0px;
+                      text-align: center;
+                      vertical-align: middle;
+                    "
                   >
-                    <img
-                      alt="UpCity"
-                      loading="lazy"
-                      width="200"
-                      height="65"
-                      decoding="async"
-                      data-nimg="1"
-                      class="object-contain mb-4"
-                      style="color: transparent"
-                      src="images/1.svg"
-                    />
-                    <p
-                      class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                      style="font-family: 'Manrope', sans-serif"
-                    >
-                      Top-rated mobile app solution providers in New Jersey
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex flex-col justify-center gap-8">
-            <div class="min-h-[220px]">
-              <div
-                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
-              >
-                <div
-                  class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
-                >
-                  <!-- Gradient border -->
-
-                  <!-- Inner dark background -->
-                  <div
-                    class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
-                  >
-                    <img
-                      alt="UpCity"
-                      loading="lazy"
-                      width="200"
-                      height="65"
-                      decoding="async"
-                      data-nimg="1"
-                      class="object-contain mb-4"
-                      style="color: transparent"
-                      src="images/1.svg"
-                    />
-                    <p
-                      class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                      style="font-family: 'Manrope', sans-serif"
-                    >
-                      Top-rated mobile app solution providers in New Jersey
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="min-h-[220px]">
-              <div
-                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
-              >
-                <div
-                  class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
-                >
-                  <!-- Gradient border -->
-
-                  <!-- Inner dark background -->
-                  <div
-                    class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
-                  >
-                    <img
-                      alt="UpCity"
-                      loading="lazy"
-                      width="200"
-                      height="65"
-                      decoding="async"
-                      data-nimg="1"
-                      class="object-contain mb-4"
-                      style="color: transparent"
-                      src="images/1.svg"
-                    />
-                    <p
-                      class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                      style="font-family: 'Manrope', sans-serif"
-                    >
-                      Top-rated mobile app solution providers in New Jersey
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="min-h-[220px]">
-              <div
-                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
-              >
-                <div
-                  class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
-                >
-                  <!-- Gradient border -->
-
-                  <!-- Inner dark background -->
-                  <div
-                    class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
-                  >
-                    <img
-                      alt="UpCity"
-                      loading="lazy"
-                      width="200"
-                      height="65"
-                      decoding="async"
-                      data-nimg="1"
-                      class="object-contain mb-4"
-                      style="color: transparent"
-                      src="images/1.svg"
-                    />
-                    <p
-                      class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                      style="font-family: 'Manrope', sans-serif"
-                    >
-                      Top-rated mobile app solution providers in New Jersey
-                    </p>
-                  </div>
+                    App of the year – L-Card <br />
+                    Developed by NewAgeSysIT
+                  </p>
                 </div>
               </div>
             </div>
           </div>
           <div class="flex flex-col justify-center gap-8">
-            <div class="min-h-[220px]">
+            <div class="min-h-[220px] h-full animation-element">
               <div
-                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
+                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
               >
                 <div
-                  class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
+                  class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
                 >
-                  <!-- Gradient border -->
-
-                  <!-- Inner dark background -->
-                  <div
-                    class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
+                  <img
+                    alt="Clutch"
+                    loading="lazy"
+                    width="130"
+                    height="37"
+                    decoding="async"
+                    data-nimg="1"
+                    class="object-contain mb-4"
+                    style="color: transparent"
+                    src="images/3.svg"
+                  />
+                  <p
+                    class="text-white/60 xl:max-w-[256px]"
+                    style="
+                      font-family: 'Manrope', sans-serif;
+                      font-weight: 500;
+                      font-style: normal;
+                      font-size: 17px;
+                      line-height: 29px;
+                      letter-spacing: 0px;
+                      text-align: center;
+                      vertical-align: middle;
+                    "
                   >
-                    <img
-                      alt="UpCity"
-                      loading="lazy"
-                      width="200"
-                      height="65"
-                      decoding="async"
-                      data-nimg="1"
-                      class="object-contain mb-4"
-                      style="color: transparent"
-                      src="images/1.svg"
-                    />
-                    <p
-                      class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                      style="font-family: 'Manrope', sans-serif"
-                    >
-                      Top-rated mobile app solution providers in New Jersey
-                    </p>
-                  </div>
+                    Top global leaders in mobile app development
+                  </p>
                 </div>
               </div>
             </div>
-            <div class="min-h-[220px]">
+            <div class="min-h-[220px] h-full animation-element">
               <div
-                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
+                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
               >
                 <div
-                  class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
+                  class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
                 >
-                  <!-- Gradient border -->
-
-                  <!-- Inner dark background -->
-                  <div
-                    class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
+                  <img
+                    alt="BusinessofApps"
+                    loading="lazy"
+                    width="254"
+                    height="45"
+                    decoding="async"
+                    data-nimg="1"
+                    class="object-contain mb-4"
+                    style="color: transparent"
+                    src="images/4.svg"
+                  />
+                  <p
+                    class="text-white/60 xl:max-w-[256px]"
+                    style="
+                      font-family: 'Manrope', sans-serif;
+                      font-weight: 500;
+                      font-style: normal;
+                      font-size: 17px;
+                      line-height: 29px;
+                      letter-spacing: 0px;
+                      text-align: center;
+                      vertical-align: middle;
+                    "
                   >
-                    <img
-                      alt="UpCity"
-                      loading="lazy"
-                      width="200"
-                      height="65"
-                      decoding="async"
-                      data-nimg="1"
-                      class="object-contain mb-4"
-                      style="color: transparent"
-                      src="images/1.svg"
-                    />
-                    <p
-                      class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                      style="font-family: 'Manrope', sans-serif"
-                    >
-                      Top-rated mobile app solution providers in New Jersey
-                    </p>
-                  </div>
+                    iOS App Development
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="min-h-[220px] h-full animation-element">
+              <div
+                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
+              >
+                <div
+                  class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
+                >
+                  <img
+                    alt="GoodFirms"
+                    loading="lazy"
+                    width="216"
+                    height="30"
+                    decoding="async"
+                    data-nimg="1"
+                    class="object-contain mb-4"
+                    style="color: transparent"
+                    src="images/5.svg"
+                  />
+                  <p
+                    class="text-white/60 xl:max-w-[256px]"
+                    style="
+                      font-family: 'Manrope', sans-serif;
+                      font-weight: 500;
+                      font-style: normal;
+                      font-size: 17px;
+                      line-height: 29px;
+                      letter-spacing: 0px;
+                      text-align: center;
+                      vertical-align: middle;
+                    "
+                  >
+                    iOS App Development
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col justify-center gap-8">
+            <div class="min-h-[220px] animation-element">
+              <div
+                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
+              >
+                <div
+                  class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
+                >
+                  <img
+                    alt="DesignRush"
+                    loading="lazy"
+                    width="284"
+                    height="64"
+                    decoding="async"
+                    data-nimg="1"
+                    class="object-contain mb-4"
+                    style="color: transparent"
+                    src="images/6.svg"
+                  />
+                  <p
+                    class="text-white/60 xl:max-w-[256px]"
+                    style="
+                      font-family: 'Manrope', sans-serif;
+                      font-weight: 500;
+                      font-style: normal;
+                      font-size: 17px;
+                      line-height: 29px;
+                      letter-spacing: 0px;
+                      text-align: center;
+                      vertical-align: middle;
+                    "
+                  >
+                    Redefining service excellence
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="min-h-[220px] animation-element">
+              <div
+                class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
+              >
+                <div
+                  class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
+                >
+                  <img
+                    alt="Clutch"
+                    loading="lazy"
+                    width="130"
+                    height="37"
+                    decoding="async"
+                    data-nimg="1"
+                    class="object-contain mb-4"
+                    style="color: transparent"
+                    src="images/1.svg"
+                  />
+                  <p
+                    class="text-white/60 xl:max-w-[256px]"
+                    style="
+                      font-family: 'Manrope', sans-serif;
+                      font-weight: 500;
+                      font-style: normal;
+                      font-size: 17px;
+                      line-height: 29px;
+                      letter-spacing: 0px;
+                      text-align: center;
+                      vertical-align: middle;
+                    "
+                  >
+                    iOS App Development
+                  </p>
                 </div>
               </div>
             </div>
@@ -473,110 +511,248 @@
         <div class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:hidden">
           <div class="min-h-[220px]">
             <div
-              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
+              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
             >
               <div
-                class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
+                class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
               >
-                <!-- Gradient border -->
-
-                <!-- Inner dark background -->
-                <div
-                  class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
+                <img
+                  alt="UpCity"
+                  loading="lazy"
+                  width="200"
+                  height="65"
+                  decoding="async"
+                  data-nimg="1"
+                  class="object-contain mb-4"
+                  style="color: transparent"
+                  src="./img/c3.png"
+                />
+                <p
+                  class="text-white/60 xl:max-w-[256px]"
+                  style="
+                    font-family: 'Manrope', sans-serif;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-size: 17px;
+                    line-height: 29px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                  "
                 >
-                  <img
-                    alt="UpCity"
-                    loading="lazy"
-                    width="200"
-                    height="65"
-                    decoding="async"
-                    data-nimg="1"
-                    class="object-contain mb-4"
-                    style="color: transparent"
-                    src="images/1.svg"
-                  />
-                  <p
-                    class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                    style="font-family: 'Manrope', sans-serif"
-                  >
-                    Top-rated mobile app solution providers in New Jersey
-                  </p>
-                </div>
+                  Top-rated mobile app solution providers in New Jersey
+                </p>
               </div>
             </div>
           </div>
           <div class="min-h-[220px]">
             <div
-              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
+              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
             >
               <div
-                class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
+                class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
               >
-                <!-- Gradient border -->
-
-                <!-- Inner dark background -->
-                <div
-                  class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
+                <img
+                  alt="Entrepreneur"
+                  loading="lazy"
+                  width="224"
+                  height="42"
+                  decoding="async"
+                  data-nimg="1"
+                  class="object-contain mb-4"
+                  style="color: transparent"
+                  src="./img/c4.png"
+                />
+                <p
+                  class="text-white/60 xl:max-w-[256px]"
+                  style="
+                    font-family: 'Manrope', sans-serif;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-size: 17px;
+                    line-height: 29px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                  "
                 >
-                  <img
-                    alt="UpCity"
-                    loading="lazy"
-                    width="200"
-                    height="65"
-                    decoding="async"
-                    data-nimg="1"
-                    class="object-contain mb-4"
-                    style="color: transparent"
-                    src="images/1.svg"
-                  />
-                  <p
-                    class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                    style="font-family: 'Manrope', sans-serif"
-                  >
-                    Top-rated mobile app solution providers in New Jersey
-                  </p>
-                </div>
+                  App of the year – L-Card
+                </p>
               </div>
             </div>
           </div>
           <div class="min-h-[220px]">
             <div
-              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 animate-card transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm hover:before:rotate-90"
+              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
             >
               <div
-                class="relative rounded-2xl p-[1px] overflow-hidden transition-transform duration-300 hover:-translate-y-1 hover:scale-[1.02] hover:shadow-sm"
+                class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
               >
-                <!-- Gradient border -->
-
-                <!-- Inner dark background -->
-                <div
-                  class="relative z-10 flex h-full flex-col items-center justify-center rounded-2xl bg-[#101010] p-5 text-center xl:p-10"
+                <img
+                  alt="Clutch"
+                  loading="lazy"
+                  width="130"
+                  height="37"
+                  decoding="async"
+                  data-nimg="1"
+                  class="object-contain mb-4"
+                  style="color: transparent"
+                  src="./img/c2.png"
+                />
+                <p
+                  class="text-white/60 xl:max-w-[256px]"
+                  style="
+                    font-family: 'Manrope', sans-serif;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-size: 17px;
+                    line-height: 29px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                  "
                 >
-                  <img
-                    alt="UpCity"
-                    loading="lazy"
-                    width="200"
-                    height="65"
-                    decoding="async"
-                    data-nimg="1"
-                    class="object-contain mb-4"
-                    style="color: transparent"
-                    src="images/1.svg"
-                  />
-                  <p
-                    class="text-[17px] leading-[29px] font-medium text-center text-white/60 xl:max-w-[256px]"
-                    style="font-family: 'Manrope', sans-serif"
-                  >
-                    Top-rated mobile app solution providers in New Jersey
-                  </p>
-                </div>
+                  Top global leaders in mobile app development
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="min-h-[220px]">
+            <div
+              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
+            >
+              <div
+                class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
+              >
+                <img
+                  alt="BusinessofApps"
+                  loading="lazy"
+                  width="254"
+                  height="45"
+                  decoding="async"
+                  data-nimg="1"
+                  class="object-contain mb-4"
+                  style="color: transparent"
+                  src="./img/c1.png"
+                />
+                <p
+                  class="text-white/60 xl:max-w-[256px]"
+                  style="
+                    font-family: 'Manrope', sans-serif;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-size: 17px;
+                    line-height: 29px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                  "
+                >
+                  iOS App Development
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="min-h-[220px]">
+            <div
+              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
+            >
+              <div
+                class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
+              >
+                <img
+                  alt="GoodFirms"
+                  loading="lazy"
+                  width="216"
+                  height="30"
+                  decoding="async"
+                  data-nimg="1"
+                  class="object-contain mb-4"
+                  style="color: transparent"
+                  src="./img/c5.png"
+                />
+                <p
+                  class="text-white/60 xl:max-w-[256px]"
+                  style="
+                    font-family: 'Manrope', sans-serif;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-size: 17px;
+                    line-height: 29px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                  "
+                >
+                  iOS App Development
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="min-h-[220px]">
+            <div
+              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
+            >
+              <div
+                class="bg-[#0D0D0D] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
+              >
+                <p
+                  class="text-white/60 xl:max-w-[256px]"
+                  style="
+                    font-family: 'Manrope', sans-serif;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-size: 17px;
+                    line-height: 29px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                  "
+                >
+                  Redefining service excellence
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="min-h-[220px]">
+            <div
+              class="relative h-full overflow-hidden rounded-2xl p-px shadow-black/10 transition-transform duration-300 before:absolute before:inset-0 before:bg-[linear-gradient(0deg,#2C2C2C_0%,#71809E_44.71%,#242526_94.71%)] before:transition-transform before:duration-300 before:ease-in-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-md hover:before:rotate-90"
+            >
+              <div
+                class="bg-[#020205] relative z-10 flex h-full flex-col items-center justify-center rounded-2xl p-5 text-center xl:p-10"
+              >
+                <img
+                  alt="Clutch"
+                  loading="lazy"
+                  width="130"
+                  height="37"
+                  decoding="async"
+                  data-nimg="1"
+                  class="object-contain mb-4"
+                  style="color: transparent"
+                  src="./img/c1.png"
+                />
+                <p
+                  class="text-white/60 xl:max-w-[256px]"
+                  style="
+                    font-family: 'Manrope', sans-serif;
+                    font-weight: 500;
+                    font-style: normal;
+                    font-size: 17px;
+                    line-height: 29px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                  "
+                >
+                  iOS App Development
+                </p>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-
     <!-- <section id="auto-carousel" class="w-full py-16 bg-slate-50 relative z-10">
       <div class="container mx-auto px-6 flex">
         <div class="w-1/4 sticky top-20 self-start">
@@ -619,14 +795,29 @@
     </section> -->
 
     <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      // 1️⃣ Animated Text Gradient Sweep
+      document.querySelectorAll(".animatedText").forEach((section) => {
+        const textSpans = section.querySelectorAll("span");
+        gsap.to(textSpans, {
+          scrollTrigger: {
+            trigger: section,
+            start: "top 80%",
+            end: "bottom 20%",
+            scrub: 1,
+          },
+          backgroundPositionX: "0%",
+          stagger: 0.2,
+          ease: "none",
+        });
+      });
+
+      // 2️⃣ Bottom Circles Animation
       const circles = document.querySelectorAll(
         "section.relative > div.absolute > span"
       );
-
-      // set initial scale
       gsap.set(circles, { scale: 0, transformOrigin: "center bottom" });
-
-      // animate scale only
       gsap.to(circles, {
         scale: 1,
         duration: 1,
@@ -634,59 +825,50 @@
         ease: "power2.out",
       });
 
-      gsap.registerPlugin(ScrollTrigger);
-
+      // 3️⃣ Scroll-triggered text reveal (#reveal-text)
       const textEl = document.querySelector(".reveal-text");
-
-      // Split text into words
-      const words = textEl.textContent.split(" ");
-      textEl.innerHTML = "";
-
-      words.forEach((word) => {
-        const span = document.createElement("span");
-        span.textContent = word + " ";
-        span.style.display = "inline-block";
-        span.style.opacity = 1; // default visible
-        span.style.transform = "translateY(0)"; // default no movement
-        span.style.color = "#999999"; // default gray
-        textEl.appendChild(span);
-      });
-
-      const spans = textEl.querySelectorAll("span");
-
-      // Scroll-triggered animation to white
-      gsap.to(spans, {
-        scrollTrigger: {
-          trigger: textEl,
-          start: "top 85%", // when section enters viewport
-          toggleActions: "play none none none", // only animate once
-        },
-        color: "#FFFFFF",
-        y: -5, // slight upward movement for smooth effect
-        duration: 0.5,
-        ease: "power2.out",
-        stagger: 0.04,
-      });
-
-      const cards = document.querySelectorAll(".animate-card");
-
-      // Initial state: slightly below + invisible
-      gsap.set(cards, { y: 50, opacity: 0 });
-
-      // Animate cards individually on scroll
-      cards.forEach((card, index) => {
-        gsap.to(card, {
-          scrollTrigger: {
-            trigger: card,
-            start: "top 90%", // when top of card is near bottom of viewport
-            toggleActions: "play none none reverse",
-          },
-          y: 0,
-          opacity: 1,
-          duration: 0.6,
-          ease: "power3.out",
-          delay: index * 0.1, // stagger like one by one
+      if (textEl) {
+        const words = textEl.textContent.split(" ");
+        textEl.innerHTML = "";
+        words.forEach((word) => {
+          const span = document.createElement("span");
+          span.textContent = word + " ";
+          span.style.display = "inline-block";
+          span.style.opacity = 1;
+          span.style.transform = "translateY(0)";
+          span.style.color = "#999999"; // default gray
+          textEl.appendChild(span);
         });
+
+        const spans = textEl.querySelectorAll("span");
+        gsap.to(spans, {
+          scrollTrigger: {
+            trigger: textEl,
+            start: "top 85%",
+            toggleActions: "play none none none",
+          },
+          color: "#FFFFFF",
+          y: -5,
+          duration: 0.5,
+          ease: "power2.out",
+          stagger: 0.04,
+        });
+      }
+
+      // 4️⃣ Cards Animation (one by one on scroll)
+      const cards = document.querySelectorAll(".animation-element");
+      gsap.from(cards, {
+        y: 50,
+        opacity: 0,
+        duration: 0.8,
+        ease: "power2.out",
+        stagger: 0.2,
+        scrollTrigger: {
+          trigger: cards[0].parentElement, // container of cards
+          start: "top 90%",
+          end: "bottom 10%",
+          toggleActions: "play none none none",
+        },
       });
     </script>
   </body>
